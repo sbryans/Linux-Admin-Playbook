@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#151C3A"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="470" rx="18" fill="url(#bg)"/>
+  <text x="450" y="42" text-anchor="middle" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">Defense in Depth on a Linux Node</text>
+  <text x="450" y="64" text-anchor="middle" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94A3B8">Each layer assumes the one outside it has already failed</text>
+  <g font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif">
+    <rect x="60"  y="90"  width="780" height="350" rx="16" fill="#0E7490" fill-opacity="0.18" stroke="#22D3EE" stroke-opacity="0.6"/>
+    <text x="80" y="116" font-size="14" font-weight="700" fill="#67E8F9">NETWORK · segmentation, nftables, zero-trust paths</text>
+    <rect x="100" y="130" width="700" height="295" rx="14" fill="#4338CA" fill-opacity="0.22" stroke="#818CF8" stroke-opacity="0.6"/>
+    <text x="120" y="156" font-size="14" font-weight="700" fill="#A5B4FC">ACCESS · SSH policy, MFA, bastions, fail2ban / CrowdSec</text>
+    <rect x="140" y="170" width="620" height="240" rx="12" fill="#6D28D9" fill-opacity="0.25" stroke="#A78BFA" stroke-opacity="0.6"/>
+    <text x="160" y="196" font-size="14" font-weight="700" fill="#C4B5FD">BASELINE · hardened template, SCAP profile, minimal packages</text>
+    <rect x="180" y="210" width="540" height="185" rx="10" fill="#A21CAF" fill-opacity="0.28" stroke="#E879F9" stroke-opacity="0.6"/>
+    <text x="200" y="236" font-size="14" font-weight="700" fill="#F0ABFC">MAC · SELinux / AppArmor confinement per service</text>
+    <rect x="220" y="250" width="460" height="130" rx="8" fill="#BE185D" fill-opacity="0.3" stroke="#F472B6" stroke-opacity="0.6"/>
+    <text x="240" y="276" font-size="14" font-weight="700" fill="#F9A8D4">RUNTIME · Falco, auditd, EDR/XDR sensor</text>
+    <rect x="260" y="290" width="380" height="75" rx="8" fill="#0B1020" stroke="#FBBF24" stroke-opacity="0.8"/>
+    <text x="450" y="322" text-anchor="middle" font-size="16" font-weight="800" fill="#FCD34D">WORKLOAD + DATA</text>
+    <text x="450" y="345" text-anchor="middle" font-size="12" fill="#FDE68A">encrypted at rest · backed up immutably</text>
+  </g>
+</svg>

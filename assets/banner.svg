@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#121A35"/>
+      <stop offset="1" stop-color="#1B1240"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#E879F9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.3" r="0.5">
+      <stop offset="0" stop-color="#818CF8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="380" fill="url(#bg)"/>
+  <rect width="1200" height="380" fill="url(#grid)"/>
+  <rect width="1200" height="380" fill="url(#glow)"/>
+
+  <!-- node constellation -->
+  <g stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.2">
+    <line x1="880" y1="90" x2="980" y2="150"/><line x1="980" y1="150" x2="1080" y2="100"/>
+    <line x1="980" y1="150" x2="960" y2="250"/><line x1="960" y1="250" x2="1070" y2="290"/>
+    <line x1="1080" y1="100" x2="1120" y2="210"/><line x1="1120" y1="210" x2="1070" y2="290"/>
+    <line x1="880" y1="90" x2="850" y2="200"/><line x1="850" y1="200" x2="960" y2="250"/>
+  </g>
+  <g>
+    <circle cx="880" cy="90" r="6" fill="#22D3EE"/><circle cx="980" cy="150" r="9" fill="#818CF8"/>
+    <circle cx="1080" cy="100" r="6" fill="#E879F9"/><circle cx="960" cy="250" r="7" fill="#22D3EE"/>
+    <circle cx="1070" cy="290" r="6" fill="#818CF8"/><circle cx="1120" cy="210" r="5" fill="#E879F9"/>
+    <circle cx="850" cy="200" r="5" fill="#818CF8"/>
+    <circle cx="980" cy="150" r="20" fill="none" stroke="#818CF8" stroke-opacity="0.4"/>
+  </g>
+
+  <text x="70" y="92" font-family="'JetBrains Mono','Fira Code',monospace" font-size="16" letter-spacing="4" fill="#22D3EE">// OPERATIONS FRAMEWORK · v1.0</text>
+  <text x="68" y="168" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="62" font-weight="800" fill="#FFFFFF">Linux Administration</text>
+  <text x="68" y="236" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="62" font-weight="800" fill="url(#accent)">Playbook</text>
+  <rect x="70" y="262" width="120" height="4" rx="2" fill="url(#accent)"/>
+  <text x="70" y="306" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#A5B4FC">Know it · Segment it · Harden it · Watch it · Patch it · Recover it · Respond · Govern</text>
+  <text x="70" y="340" font-family="'JetBrains Mono','Fira Code',monospace" font-size="14" fill="#64748B">bare metal · VMs · containers · SELinux · AppArmor · complex estates</text>
+</svg>

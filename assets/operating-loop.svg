@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#151C3A"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#818CF8"/><stop offset="1" stop-color="#4F46E5"/>
+    </radialGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#64748B"/>
+    </marker>
+  </defs>
+  <rect width="900" height="640" rx="18" fill="url(#bg)"/>
+  <text x="450" y="44" text-anchor="middle" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">The Operating Loop</text>
+  <text x="450" y="68" text-anchor="middle" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94A3B8">Eight disciplines · one continuous cycle · every lesson feeds the next lap</text>
+
+  <circle cx="450" cy="350" r="220" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 8"/>
+  <path d="M 450 130 A 220 220 0 1 1 449 130" fill="none" stroke="#818CF8" stroke-opacity="0.25" stroke-width="14"/>
+
+  <circle cx="450" cy="350" r="78" fill="url(#core)"/>
+  <circle cx="450" cy="350" r="92" fill="none" stroke="#818CF8" stroke-opacity="0.35"/>
+  <text x="450" y="344" text-anchor="middle" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">OPERATE</text>
+  <text x="450" y="368" text-anchor="middle" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#E0E7FF">MAC everywhere</text>
+  <text x="450" y="384" text-anchor="middle" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#E0E7FF">SELinux · AppArmor</text>
+
+  <g font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif">
+    <!-- 8 nodes at 45° steps, r=220, centre 450,350 -->
+    <g transform="translate(450,130)"><circle r="44" fill="#0E7490"/><text y="-6" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">1</text><text y="14" text-anchor="middle" font-size="11" fill="#CFFAFE">Observe</text></g>
+    <g transform="translate(605.6,194.4)"><circle r="44" fill="#0369A1"/><text y="-6" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">2</text><text y="14" text-anchor="middle" font-size="11" fill="#E0F2FE">Segment</text></g>
+    <g transform="translate(670,350)"><circle r="44" fill="#4338CA"/><text y="-6" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">3</text><text y="14" text-anchor="middle" font-size="11" fill="#E0E7FF">Template</text></g>
+    <g transform="translate(605.6,505.6)"><circle r="44" fill="#6D28D9"/><text y="-6" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">4</text><text y="14" text-anchor="middle" font-size="11" fill="#EDE9FE">Detect</text></g>
+    <g transform="translate(450,570)"><circle r="44" fill="#A21CAF"/><text y="-6" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">5</text><text y="14" text-anchor="middle" font-size="11" fill="#FAE8FF">Patch</text></g>
+    <g transform="translate(294.4,505.6)"><circle r="44" fill="#BE185D"/><text y="-6" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">6</text><text y="14" text-anchor="middle" font-size="11" fill="#FCE7F3">Recover</text></g>
+    <g transform="translate(230,350)"><circle r="44" fill="#B91C1C"/><text y="-6" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">7</text><text y="14" text-anchor="middle" font-size="11" fill="#FEE2E2">Respond</text></g>
+    <g transform="translate(294.4,194.4)"><circle r="44" fill="#B45309"/><text y="-6" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">8</text><text y="14" text-anchor="middle" font-size="11" fill="#FEF3C7">Govern</text></g>
+  </g>
+
+  <g font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#94A3B8">
+    <text x="510" y="112">NetBox · source of truth</text>
+    <text x="660" y="170">nftables · Falco · fail2ban</text>
+    <text x="726" y="354">OpenSCAP · Rudder</text>
+    <text x="660" y="545">XDR · SIEM</text>
+    <text x="510" y="625">rings · windows</text>
+    <text x="110" y="545">RPO · RTO · drills</text>
+    <text x="70" y="354">contain · eradicate</text>
+    <text x="110" y="170">risk · audit · report</text>
+  </g>
+</svg>
